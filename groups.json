@@ -1,0 +1,63 @@
+{
+  "groups": [
+    {
+      "group_id": 2,
+      "size": 9,
+      "images": [
+        "humansBlurred\\humanboy_copy01.jpg",
+        "humansBlurred\\humanboy_copy02.jpg",
+        "humansBlurred\\humanboy_copy03.jpg",
+        "humansBlurred\\humanboy_copy04.jpg",
+        "humansBlurred\\humanboy_copy05.jpg",
+        "humansBlurred\\humanboy_copy06.jpg",
+        "humansBlurred\\humanboy_copy07.jpg",
+        "humansBlurred\\humanboy_copy08.jpg",
+        "humansBlurred\\humanboy_copy09.jpg"
+      ]
+    },
+    {
+      "group_id": 3,
+      "size": 9,
+      "images": [
+        "humansBlurred\\humangirl_copy01.jpg",
+        "humansBlurred\\humangirl_copy02.jpg",
+        "humansBlurred\\humangirl_copy03.jpg",
+        "humansBlurred\\humangirl_copy04.jpg",
+        "humansBlurred\\humangirl_copy05.jpg",
+        "humansBlurred\\humangirl_copy06.jpg",
+        "humansBlurred\\humangirl_copy07.jpg",
+        "humansBlurred\\humangirl_copy08.jpg",
+        "humansBlurred\\humangirl_copy09.jpg"
+      ]
+    },
+    {
+      "group_id": 1,
+      "size": 6,
+      "images": [
+        "humansBlurred\\humanboy3_copy01.jpg",
+        "humansBlurred\\humanboy3_copy02.jpg",
+        "humansBlurred\\humanboy3_copy03.jpg",
+        "humansBlurred\\humanboy3_copy04.jpg",
+        "humansBlurred\\humanboy3_copy05.jpg",
+        "humansBlurred\\humanboy3_copy06.jpg"
+      ]
+    },
+    {
+      "group_id": 0,
+      "size": 5,
+      "images": [
+        "humansBlurred\\humanboy2_copy01.jpg",
+        "humansBlurred\\humanboy2_copy02.jpg",
+        "humansBlurred\\humanboy2_copy03.jpg",
+        "humansBlurred\\humanboy2_copy04.jpg",
+        "humansBlurred\\humanboy2_copy05.jpg"
+      ]
+    }
+  ],
+  "singletons": [],
+  "stats": {
+    "total_images": 29,
+    "num_groups": 4,
+    "num_singletons": 0
+  }
+}

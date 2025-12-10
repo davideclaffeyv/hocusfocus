@@ -1,0 +1,477 @@
+{
+  "ranked_groups": [
+    {
+      "group_id": 2,
+      "size": 9,
+      "images": [
+        {
+          "path": "humansBlurred\\humanboy_copy07.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 32.1,
+          "overall_focus": 16.36,
+          "focus_score": 32.1,
+          "rank": 1
+        },
+        {
+          "path": "humansBlurred\\humanboy_copy03.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 16.56,
+          "overall_focus": 8.47,
+          "focus_score": 16.56,
+          "rank": 2
+        },
+        {
+          "path": "humansBlurred\\humanboy_copy04.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 8.5,
+          "overall_focus": 4.4,
+          "focus_score": 8.5,
+          "rank": 3
+        },
+        {
+          "path": "humansBlurred\\humanboy_copy05.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 4.28,
+          "overall_focus": 2.28,
+          "focus_score": 4.28,
+          "rank": 4
+        },
+        {
+          "path": "humansBlurred\\humanboy_copy06.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 3.3,
+          "overall_focus": 1.78,
+          "focus_score": 3.3,
+          "rank": 5
+        },
+        {
+          "path": "humansBlurred\\humanboy_copy08.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 3.3,
+          "overall_focus": 1.78,
+          "focus_score": 3.3,
+          "rank": 6
+        },
+        {
+          "path": "humansBlurred\\humanboy_copy02.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 1.94,
+          "overall_focus": 1.08,
+          "focus_score": 1.94,
+          "rank": 7
+        },
+        {
+          "path": "humansBlurred\\humanboy_copy01.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 1.57,
+          "overall_focus": 0.95,
+          "focus_score": 1.57,
+          "rank": 8
+        },
+        {
+          "path": "humansBlurred\\humanboy_copy09.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 1.57,
+          "overall_focus": 0.95,
+          "focus_score": 1.57,
+          "rank": 9
+        }
+      ],
+      "best_image": "humansBlurred\\humanboy_copy07.jpg",
+      "best_focus_score": 32.1
+    },
+    {
+      "group_id": 3,
+      "size": 9,
+      "images": [
+        {
+          "path": "humansBlurred\\humangirl_copy01.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 10.89,
+          "overall_focus": 4.45,
+          "focus_score": 10.89,
+          "rank": 1
+        },
+        {
+          "path": "humansBlurred\\humangirl_copy03.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 10.89,
+          "overall_focus": 4.45,
+          "focus_score": 10.89,
+          "rank": 2
+        },
+        {
+          "path": "humansBlurred\\humangirl_copy05.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 6.22,
+          "overall_focus": 2.72,
+          "focus_score": 6.22,
+          "rank": 3
+        },
+        {
+          "path": "humansBlurred\\humangirl_copy06.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 6.22,
+          "overall_focus": 2.72,
+          "focus_score": 6.22,
+          "rank": 4
+        },
+        {
+          "path": "humansBlurred\\humangirl_copy08.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 0.99
+            }
+          ],
+          "subject_focus": 4.42,
+          "overall_focus": 2.01,
+          "focus_score": 4.42,
+          "rank": 5
+        },
+        {
+          "path": "humansBlurred\\humangirl_copy09.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 0.99
+            }
+          ],
+          "subject_focus": 4.42,
+          "overall_focus": 2.01,
+          "focus_score": 4.42,
+          "rank": 6
+        },
+        {
+          "path": "humansBlurred\\humangirl_copy02.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 0.99
+            }
+          ],
+          "subject_focus": 3.52,
+          "overall_focus": 1.69,
+          "focus_score": 3.52,
+          "rank": 7
+        },
+        {
+          "path": "humansBlurred\\humangirl_copy04.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 0.99
+            }
+          ],
+          "subject_focus": 3.28,
+          "overall_focus": 1.58,
+          "focus_score": 3.28,
+          "rank": 8
+        },
+        {
+          "path": "humansBlurred\\humangirl_copy07.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 0.99
+            }
+          ],
+          "subject_focus": 3.28,
+          "overall_focus": 1.58,
+          "focus_score": 3.28,
+          "rank": 9
+        }
+      ],
+      "best_image": "humansBlurred\\humangirl_copy01.jpg",
+      "best_focus_score": 10.89
+    },
+    {
+      "group_id": 1,
+      "size": 6,
+      "images": [
+        {
+          "path": "humansBlurred\\humanboy3_copy01.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 94.65,
+          "overall_focus": 42.85,
+          "focus_score": 94.65,
+          "rank": 1
+        },
+        {
+          "path": "humansBlurred\\humanboy3_copy05.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 5.17,
+          "overall_focus": 4.16,
+          "focus_score": 5.17,
+          "rank": 2
+        },
+        {
+          "path": "humansBlurred\\humanboy3_copy06.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 5.17,
+          "overall_focus": 4.16,
+          "focus_score": 5.17,
+          "rank": 3
+        },
+        {
+          "path": "humansBlurred\\humanboy3_copy04.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 1.99,
+          "overall_focus": 1.96,
+          "focus_score": 1.99,
+          "rank": 4
+        },
+        {
+          "path": "humansBlurred\\humanboy3_copy02.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 1.88,
+          "overall_focus": 1.88,
+          "focus_score": 1.88,
+          "rank": 5
+        },
+        {
+          "path": "humansBlurred\\humanboy3_copy03.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 1.79,
+          "overall_focus": 1.8,
+          "focus_score": 1.79,
+          "rank": 6
+        }
+      ],
+      "best_image": "humansBlurred\\humanboy3_copy01.jpg",
+      "best_focus_score": 94.65
+    },
+    {
+      "group_id": 0,
+      "size": 5,
+      "images": [
+        {
+          "path": "humansBlurred\\humanboy2_copy03.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 79.33,
+          "overall_focus": 38.84,
+          "focus_score": 79.33,
+          "rank": 1
+        },
+        {
+          "path": "humansBlurred\\humanboy2_copy05.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 79.33,
+          "overall_focus": 38.84,
+          "focus_score": 79.33,
+          "rank": 2
+        },
+        {
+          "path": "humansBlurred\\humanboy2_copy02.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 32.34,
+          "overall_focus": 16.24,
+          "focus_score": 32.34,
+          "rank": 3
+        },
+        {
+          "path": "humansBlurred\\humanboy2_copy04.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 7.93,
+          "overall_focus": 4.09,
+          "focus_score": 7.93,
+          "rank": 4
+        },
+        {
+          "path": "humansBlurred\\humanboy2_copy01.jpg",
+          "subject_detected": true,
+          "num_subjects": 1,
+          "subjects": [
+            {
+              "class": "person",
+              "confidence": 1.0
+            }
+          ],
+          "subject_focus": 5.24,
+          "overall_focus": 2.94,
+          "focus_score": 5.24,
+          "rank": 5
+        }
+      ],
+      "best_image": "humansBlurred\\humanboy2_copy03.jpg",
+      "best_focus_score": 79.33
+    }
+  ],
+  "singletons": [],
+  "stats": {
+    "total_images": 29,
+    "num_groups": 4,
+    "num_singletons": 0
+  }
+}
